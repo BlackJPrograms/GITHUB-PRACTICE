@@ -1,6 +1,6 @@
 # My GitHub Practice Repository
 
-Name: Justin Blackshear
+Name: Justin Blackshear.
 
 Course: Introduction to Computer Science
 
